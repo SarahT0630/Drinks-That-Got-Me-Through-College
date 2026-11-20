@@ -112,7 +112,11 @@ body{
     grid-row-gap: 0px;
     width: 100%;
     aspect-ratio: 16 / 6;
-    background-color: red;
+    background-image: url("https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/Untitled_Artwork%202.png?raw=true");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
 }
 
 .scene input[type="radio"]{
@@ -169,6 +173,10 @@ body{
     transform: translateY(30px) rotate(4deg);
     transition: transform .4s ease-out;
     background-color: brown;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr); /*CSS Grid Generator */
+    grid-template-rows: repeat(15, 1fr);
+    gap: 1px;
 }
 
 .x{
@@ -180,6 +188,34 @@ body{
     font-size: 1.5rem;
     cursor: pointer;
     pointer-events: auto;
+}
+
+.photo{
+    grid-column: span 3 / span 3; /*CSS Grid Generator */
+    grid-row: span 5 / span 5;
+    grid-column-start: 2;
+    grid-row-start: 2;
+}
+
+.ratings{
+    grid-column: span 4 / span 4; /*CSS Grid Generator */
+    grid-row: span 3 / span 3;
+    grid-column-start: 6;
+    grid-row-start: 2;
+}
+
+h2{
+    grid-column: span 8 / span 8; /*CSS Grid Generator */
+    grid-row: span 2 / span 2;
+    grid-column-start: 2;
+    grid-row-start: 8;
+}
+
+.body{
+    grid-column: span 8 / span 8; /*CSS Grid Generator */
+    grid-row: span 5 / span 5;
+    grid-column-start: 2;
+    grid-row-start: 10;
 }
 
 #drink:checked ~ #pop-drink {
