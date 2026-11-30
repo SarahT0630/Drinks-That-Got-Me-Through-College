@@ -95,7 +95,7 @@ html,body{
 }
 
 body{
-    background-color: blue;
+    background-color: #F8F4EB;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -131,8 +131,8 @@ body{
 }
 
 #spot-drink{
-    grid-column: 19;
-    grid-row:14;
+    grid-column: 15 / 20;
+    grid-row: 10 / 14;
 }
 
 .hotspot img{
@@ -172,7 +172,10 @@ body{
     pointer-events: auto;
     transform: translateY(30px) rotate(4deg);
     transition: transform .4s ease-out;
-    background-color: brown;
+    background-image: url('https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/dark_green_paper.webp?raw=true'), url('https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/paper_texture.jpg?raw=true');
+    background-repeat: repeat, no-repeat;
+    background-position: center, center;
+    background-blend-mode: luminoisty;
     display: grid;
     grid-template-columns: repeat(10, 1fr); /*CSS Grid Generator */
     grid-template-rows: repeat(15, 1fr);
