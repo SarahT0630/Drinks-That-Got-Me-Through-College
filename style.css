@@ -13,7 +13,7 @@
 /* 3. Enable keyword animations */
 @media (prefers-reduced-motion: no-preference) {
     html {
-        interpolate-size: allow-keywords;
+        interpolate-size: allow-fkeywords;
     }
 }
 
@@ -130,7 +130,7 @@ body{
 
 }
 
-#spot-drink{
+#spot-peachVibe{
     grid-column: 15 / 20;
     grid-row: 10 / 14;
 }
@@ -151,31 +151,30 @@ body{
     grid-row-gap: 0px;
     z-index: 10;
     visibility: hidden;
+    opactiy: 0;
     pointer-events: none; /*claude help*/
     transition: opacity .3s, visibility .3s;
 }
 
 .stock {
-    grid-column: 8 / 13;
+    grid-column: 10 / 15;
     grid-row: 7 / 21;
     width: 100%;
-    transform: translateY(30x) rotate(-8deg);
+    transform: translateY(30px) rotate(0deg);
     transition: transform .4s ease-out;
-    background-color: darkgray;
 }
 
 .infoCard{
-    grid-column: 29/ 42;
+    grid-column: 28/ 41;
     grid-row: 5 / 24;
     position: relative;
     z-index: 1;
     pointer-events: auto;
-    transform: translateY(30px) rotate(4deg);
+    transform: translateY(30px) rotate(0deg);
     transition: transform .4s ease-out;
-    background-image: url('https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/dark_green_paper.webp?raw=true'), url('https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/paper_texture.jpg?raw=true');
-    background-repeat: repeat, no-repeat;
-    background-position: center, center;
-    background-blend-mode: luminoisty;
+    background-image: url('https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/Light%20Color%20Paper.jpg?raw=true');
+    background-repeat: no-repeat;
+    background-position: center;
     display: grid;
     grid-template-columns: repeat(10, 1fr); /*CSS Grid Generator */
     grid-template-rows: repeat(15, 1fr);
@@ -221,15 +220,43 @@ h2{
     grid-row-start: 10;
 }
 
-#drink:checked ~ #pop-drink {
+
+/*What needs to be copied for each drink (replace peach vibe with name*/
+#spot-peachVibe{
+    grid-column: 15 / 20;
+    grid-row: 10 / 14;
+}
+
+#peachVibe:checked ~ #pop-peachVibe {
     opacity: 1;
     visibility: visible;
 }
 
-#drink:checked ~ #pop-drink .stock{
+#peachVibe:checked ~ #pop-peachVibe .stock{
     transform: translateY(0) rotate(-8deg);
 }
 
-#drink:checked ~ #pop-drink .infoCard{
+#peachVibe:checked ~ #pop-peachVibe .infoCard{
     transform: translateY(0) rotate(4deg);
 }
+/* END What needs to be copied for each drink */
+
+/*Drink start*/
+#spot-madCatterCoffee{
+    grid-column: 10 / 15;
+    grid-row: 10 / 14;
+}
+
+#madCatterCoffee:checked ~ #pop-madCatterCoffee {
+    opacity: 1;
+    visibility: visible;
+}
+
+#madCatterCoffee:checked ~ #pop-madCatterCoffee .stock{
+    transform: translateY(0) rotate(-8deg);
+}
+
+#madCatterCoffee:checked ~ #pop-madCatterCoffee .infoCard{
+    transform: translateY(0) rotate(4deg);
+}
+/*Drink end*/
