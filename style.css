@@ -151,7 +151,7 @@ body{
     grid-row-gap: 0px;
     z-index: 10;
     visibility: hidden;
-    opactiy: 0;
+    opacity: 0;
     pointer-events: none; /*claude help*/
     transition: opacity .3s, visibility .3s;
 }
