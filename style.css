@@ -271,8 +271,9 @@ h2{
 
 /*What needs to be copied for each drink (replace peach vibe with name*/
 #spot-peachVibe{
-    grid-column: 15 / 20;
-    grid-row: 10 / 14;
+    grid-column: 10 / 13;
+    grid-row: 14 / 17;
+    translate: 0 -10%;
 }
 
 #peachVibe:checked ~ #pop-peachVibe {
@@ -291,8 +292,9 @@ h2{
 
 /*Drink start*/
 #spot-madCatterCoffee{
-    grid-column: 10 / 15;
-    grid-row: 10 / 14;
+    grid-column: 30 / 33;
+    grid-row: 12 / 16;
+    translate: 0 -5%;
 }
 
 #madCatterCoffee:checked ~ #pop-madCatterCoffee {
