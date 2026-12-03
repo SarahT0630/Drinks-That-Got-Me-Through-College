@@ -371,4 +371,16 @@ h2{
         width: 100%;
         transition: transform .4s ease-out;
     }
+
+    #spot-madCatterCoffee{
+        grid-column: 17 / 21;
+        grid-row: 7 / 11;
+        translate: 0 -12%;
+    }
+
+    #spot-peachVibe{
+        grid-column: 10 / 13;
+        grid-row: 16 / 19;
+        translate: 0 5%;
+    }
 }
