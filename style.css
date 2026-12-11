@@ -106,6 +106,7 @@ body{
     grid-column-gap: 0px;
     grid-row-gap: 0px;
     width: 100%;
+    font-family: 'Adorn-Roman' ;
 }
 
 .topBar{
@@ -118,7 +119,7 @@ body{
     align-items: center;
     padding-inline: 1.5rem;
     background-color: #4b5a3a;      
-    color: #F8F4EB;                   
+    color: #F7E6CA;                   
     z-index: 5;
 }
 
@@ -307,6 +308,48 @@ h2{
 }
 
 #madCatterCoffee:checked ~ #pop-madCatterCoffee .infoCard{
+    transform: translateY(0) rotate(4deg);
+}
+/*Drink end*/
+
+/*Drink start*/
+#spot-madCatterMatcha{
+    grid-column: 33 / 36;
+    grid-row: 12 / 16;
+    translate: 0 -7%;
+}
+
+#madCatterMatcha:checked ~ #pop-madCatterMatcha {
+    opacity: 1;
+    visibility: visible;
+}
+
+#madCatterMatcha:checked ~ #pop-madCatterMatcha .stock{
+    transform: translateY(0) rotate(var(--stock-rot,-8deg));
+}
+
+#madCatterMatcha:checked ~ #pop-madCatterMatcha .infoCard{
+    transform: translateY(0) rotate(4deg);
+}
+/*Drink end*/
+
+/*Drink start*/
+#spot-redbullApple{
+    grid-column: 33 / 36;
+    grid-row: 12 / 16;
+    translate: 0 -7%;
+}
+
+#redbullApple:checked ~ #pop-redbullApple {
+    opacity: 1;
+    visibility: visible;
+}
+
+#redbullApple:checked ~ #pop-redbullApple .stock{
+    transform: translateY(0) rotate(var(--stock-rot,-8deg));
+}
+
+#redbullApple:checked ~ #pop-redbullApple .infoCard{
     transform: translateY(0) rotate(4deg);
 }
 /*Drink end*/
