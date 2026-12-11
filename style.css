@@ -335,9 +335,9 @@ h2{
 
 /*Drink start*/
 #spot-redbullApple{
-    grid-column: 33 / 36;
-    grid-row: 12 / 16;
-    translate: 0 -7%;
+    grid-column: 13 / 16;
+    grid-row: 14 / 17;
+    translate: 0 -10%;
 }
 
 #redbullApple:checked ~ #pop-redbullApple {
