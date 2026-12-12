@@ -114,7 +114,7 @@ body{
     top: 0;
     left: 0;
     width: 100%;
-    height: 4rem;                
+    height: 3.5rem;                
     display: flex;
     align-items: center;
     padding-inline: 1.5rem;
@@ -151,7 +151,7 @@ body{
     pointer-events: none;
 }
 
-.board { grid-row: 1 / -1; padding-block: 1.5vh; }
+.board { grid-row: 1 / -1; padding-block: 0.5vh; }
 
 .board img {
     width: 100%;
@@ -160,13 +160,16 @@ body{
 }
 
 #board1 { 
-    grid-column: 5  / 12; 
+    grid-column: 4  / 13; 
 }
 #board2 { 
-    grid-column: 21 / 28; 
+    grid-column: 20 / 29; 
 }
 #board3 { 
-    grid-column: 37 / 44; }
+    grid-column: 36 / 45; }
+
+#board4 { 
+    display: none; }
 
 .scene input[type="radio"]{
     display: none;
@@ -209,6 +212,8 @@ body{
     grid-column: 10 / 16;
     grid-row: 8 / 21;
     width: 100%;
+    object-fit: contain;
+    object-position: center;
     transform: translateY(30px) rotate(0deg);
     transition: transform .4s ease-out;
 }
@@ -217,8 +222,14 @@ body{
     grid-column: 11 / 18;
     grid-row: 8 / 25;
     width: 100%;
+    object-fit: contain;
+    object-position: center;
     transform: translateY(30px) rotate(0deg);
     transition: transform .4s ease-out;
+}
+
+.stockMini{
+    display: none;
 }
 
 .infoCard{
@@ -254,7 +265,9 @@ body{
     grid-row: 2/ 10;
     width: 100%;
     object-fit:cover;
-    translate: 0% 5%;
+    align-self: center;
+    justify-self: center;
+    translate: 0% 30%;
 
     border: 0.6vw solid #fff;        
     border-bottom-width: 1.2vw;       
@@ -497,13 +510,60 @@ h2{
 /*Drink end*/
 
 @media (max-aspect-ratio: 3/2){
+   
     .infoCard{
         grid-column: 14 / 36;
         grid-row: 5 / 26;       
     }
+    .stock{
+        display: none;
+    }
+    .stockMini{
+        display: block;
+        position: absolute;
+        right: 3%;            /* was 5% */
+        bottom: 2.5%;         /* was 4% */
+        width: 10%;           /* was 12% */
+        height: auto;
+        rotate: 6deg;
+        z-index: 3;
+        pointer-events: none;
+    }
+
+    .body{
+        padding-right: 5%;
+    }
+    .photo{
+        grid-column: 3 / 9;     
+        grid-row: 2 / 9;        
+    }
+}
+
+@media (max-aspect-ratio: 9 /8){
+     #board1 {
+        grid-column: 6  / 20;
+    } 
+    #board2 {
+        grid-column: 29 / 43;
+    }
+    #board3 {
+        display:none;
+    }
 }
 
 @media (max-aspect-ratio: 3/4){
+    #board1 {
+        display: none;
+    } 
+    #board2 {
+        display: none;
+    }
+    #board4{
+        display: block;
+        grid-column: 14 /36 ;
+        translate: 0 -15vh;
+    }
+
     .scene{
         aspect-ratio: 648 / 492;
         background-image: url("https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/longCounter.png?raw=true");
@@ -520,9 +580,26 @@ h2{
         width: 100%;
         transition: transform .4s ease-out;
     }
+    .ratings{
+        translate: 0% -20%;    
+    }
+
+    .photo{
+        translate: 0% 40%;
+    }
 }
 
-@media (max-aspect-ratio: 5/4){
+@media (max-aspect-ratio: 8/8){
+
+    #board1 {
+        grid-column: 9  / 20;
+        translate: 0 -20vh;
+    } 
+    #board2 {
+        grid-column: 30 / 41;
+        translate: 0 -20vh;
+    }
+
     .scene{
         aspect-ratio: 648 / 492;
         background-image: url("https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/shortCounter.png?raw=true");
@@ -546,9 +623,93 @@ h2{
         translate: 0 -12%;
     }
 
+    #spot-madCatterMatcha{
+        grid-column: 22 / 26;
+        grid-row: 7 / 11;
+        translate: 0 -14%;
+    }
+
     #spot-peachVibe{
-        grid-column: 10 / 13;
+        grid-column: 10 / 12;
         grid-row: 16 / 19;
         translate: 0 5%;
+    }
+
+    #spot-monsterPeach{
+        grid-column: 35 / 37;
+        grid-row: 16 / 19;
+        translate: 0 5%;
+    }
+
+    #spot-redbullPeach{
+        grid-column: 15 / 17;
+        grid-row: 16 / 19;
+        translate: 0 5%;
+    }
+
+    #spot-spritzVibe{
+        grid-column: 21 / 23;
+        grid-row: 16 / 19;
+        translate: 0 5%;
+    }
+
+    #spot-monsterStrawberry{
+        grid-column: 26 / 28;
+        grid-row: 16 / 19;
+        translate: 0 5%;
+    }
+
+    #spot-redbullApple{
+        grid-column: 30 / 32;
+        grid-row: 16 / 19;
+        translate: 0 5%;
+    }
+    
+    #spot-peachVibe2{
+        grid-column: 30 / 32;
+        grid-row: 20 / 23;
+        translate: 0 5%;
+    }
+
+    #spot-monsterPeach2{
+        grid-column: 11 / 13;
+        grid-row: 20 / 23;
+        translate: 0 5%;
+    }
+
+    #spot-redbullPeach2{
+        grid-column: 36 / 38;
+        grid-row: 20 / 23;
+        translate: 0 5%;
+    }
+
+    #spot-spritzVibe2{
+        grid-column: 14 / 16;
+        grid-row: 20 / 23;
+        translate: 0 5%;
+    }
+
+    #spot-monsterStrawberry2{
+        grid-column: 24 / 26;
+        grid-row: 20 / 23;
+        translate: 0 5%;
+    }
+
+    #spot-redbullApple2{
+        grid-column: 19 / 21;
+        grid-row: 20 / 23;
+        translate: 0 5%;
+    }
+
+
+    h2{
+        font-size: 1.2rem;   
+    }
+    .body{
+        font-size: 0.8rem;      
+    }
+
+    .ratings{
+        font-size: 0.8rem;  
     }
 }
