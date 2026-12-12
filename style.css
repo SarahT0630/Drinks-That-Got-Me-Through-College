@@ -206,8 +206,16 @@ body{
 }
 
 .stock {
-    grid-column: 10 / 15;
-    grid-row: 7 / 21;
+    grid-column: 10 / 16;
+    grid-row: 8 / 21;
+    width: 100%;
+    transform: translateY(30px) rotate(0deg);
+    transition: transform .4s ease-out;
+}
+
+.stockC {
+    grid-column: 11 / 18;
+    grid-row: 8 / 25;
     width: 100%;
     transform: translateY(30px) rotate(0deg);
     transition: transform .4s ease-out;
@@ -215,7 +223,7 @@ body{
 
 .infoCard{
     grid-column: 28/ 41;
-    grid-row: 5 / 24;
+    grid-row: 5 / 26;
     position: relative;
     z-index: 1;
     pointer-events: auto;
@@ -225,27 +233,28 @@ body{
     background-repeat: no-repeat;
     background-position: center;
     display: grid;
-    grid-template-columns: repeat(10, 1fr); /*CSS Grid Generator */
-    grid-template-rows: repeat(15, 1fr);
+    grid-template-columns: repeat(20, 1fr); /*CSS Grid Generator */
+    grid-template-rows: repeat(30, 1fr);
     gap: 1px;
 }
 
 .x{
     position: absolute;
-    top: 6px;
-    left: 10px;
+    top: -0.5rem;
+    left: 0.2rem;
     z-index: 2;
     padding: .5rem;
-    font-size: 1.5rem;
+    font-size: 1.75rem;
     cursor: pointer;
     pointer-events: auto;
 }
 
 .photo{
-    grid-column: span 3 / span 3; /*CSS Grid Generator */
-    grid-row: span 5 / span 5;
-    grid-column-start: 2;
-    grid-row-start: 2;
+    grid-column: 3 / 10;
+    grid-row: 2/ 10;
+    width: 100%;
+    object-fit:cover;
+    translate: 0% 5%;
 
     border: 0.6vw solid #fff;        
     border-bottom-width: 1.2vw;       
@@ -254,32 +263,48 @@ body{
 }
 
 .ratings{
-    grid-column: span 4 / span 4; /*CSS Grid Generator */
-    grid-row: span 3 / span 3;
-    grid-column-start: 6;
-    grid-row-start: 2;
+    grid-column: 12 / 20;
+    grid-row: 5 / 11;
 }
 
 h2{
-    grid-column: span 8 / span 8; /*CSS Grid Generator */
-    grid-row: span 2 / span 2;
-    grid-column-start: 2;
-    grid-row-start: 8;
+    grid-column: 2 / 20;
+    grid-row: 16 / 17;
+    font-size: 1.5rem;
+}
+
+#pop-madCatterMatcha h2 {
+    grid-row: 17 / 18;
+}
+
+#pop-madCatterMatcha .body {
+    grid-row: 18 / 30;
 }
 
 .body{
-    grid-column: span 8 / span 8; /*CSS Grid Generator */
-    grid-row: span 5 / span 5;
-    grid-column-start: 2;
-    grid-row-start: 10;
+    grid-column: 2 / 20;
+    grid-row: 17 / 30;
+    font-size: 0.95rem;
+
+    min-height: 0;          
+    overflow-y: auto;       
+    padding-right: 0.4rem;
+    scrollbar-width: thin;
+    scrollbar-color: #4b5a3a transparent;
 }
 
 
 /*What needs to be copied for each drink (replace peach vibe with name*/
 #spot-peachVibe{
-    grid-column: 10 / 13;
+    grid-column: 10 / 11;
     grid-row: 14 / 17;
     translate: 0 -10%;
+}
+
+#spot-peachVibe2{
+    grid-column: 17 / 18;
+    grid-row: 14 / 17;
+    translate: -15% -10%;
 }
 
 #peachVibe:checked ~ #pop-peachVibe {
@@ -340,9 +365,15 @@ h2{
 
 /*Drink start*/
 #spot-redbullApple{
-    grid-column: 13 / 16;
+    grid-column: 12 / 13;
     grid-row: 14 / 17;
-    translate: 0 -10%;
+    translate: 8% -10%;
+}
+
+#spot-redbullApple2{
+    grid-column: 21 / 22;
+    grid-row: 18 / 21;
+    translate: -20% -10%;
 }
 
 #redbullApple:checked ~ #pop-redbullApple {
@@ -361,9 +392,15 @@ h2{
 
 /*Drink start*/
 #spot-redbullPeach{
-    grid-column: 14 / 17;
+    grid-column: 14 / 15;
     grid-row: 18 / 21;
-    translate: 0 -10%;
+    translate: -40% -10%;
+}
+
+#spot-redbullPeach2{
+    grid-column: 19 / 20;
+    grid-row: 14 / 17;
+    translate: -25% -10%;
 }
 
 #redbullPeach:checked ~ #pop-redbullPeach {
@@ -382,9 +419,14 @@ h2{
 
 /*Drink start*/
 #spot-spritzVibe{
-    grid-column: 18 / 21;
+    grid-column: 18 / 19;
     grid-row: 18 / 21;
     translate: 0 -10%;
+}
+#spot-spritzVibe2{
+    grid-column: 11 / 12;
+    grid-row: 18 / 21;
+    translate: 50% -10%;
 }
 
 #spritzVibe:checked ~ #pop-spritzVibe {
@@ -403,9 +445,15 @@ h2{
 
 /*Drink start*/
 #spot-monsterPeach{
-    grid-column: 20 / 23;
+    grid-column: 21 / 22;
     grid-row: 14 / 17;
-    translate: 0 -5%;
+    translate: 30% -7%;
+}
+
+#spot-monsterPeach2{
+    grid-column: 14 / 15;
+    grid-row: 14 / 17;
+    translate: 35% -7%;
 }
 
 #monsterPeach:checked ~ #pop-monsterPeach {
@@ -424,7 +472,13 @@ h2{
 
 /*Drink start*/
 #spot-monsterStrawberry{
-    grid-column: 9 / 12;
+    grid-column: 10 / 11;
+    grid-row: 18 / 21;
+    translate: 0 -8%;
+}
+
+#spot-monsterStrawberry2{
+    grid-column: 16 / 17;
     grid-row: 18 / 21;
     translate: 0 -8%;
 }
@@ -443,26 +497,6 @@ h2{
 }
 /*Drink end*/
 
-/*Drink start*/
-#spot-redbullApple{
-    grid-column: 13 / 16;
-    grid-row: 14 / 17;
-    translate: 0 -10%;
-}
-
-#redbullApple:checked ~ #pop-redbullApple {
-    opacity: 1;
-    visibility: visible;
-}
-
-#redbullApple:checked ~ #pop-redbullApple .stock{
-    transform: translateY(0) rotate(var(--stock-rot,-8deg));
-}
-
-#redbullApple:checked ~ #pop-redbullApple .infoCard{
-    transform: translateY(0) rotate(4deg);
-}
-/*Drink end*/
 
 @media (max-aspect-ratio: 3/4){
     .scene{
@@ -470,20 +504,8 @@ h2{
         background-image: url("https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/shortCounter.png?raw=true");
     }
     .infoCard{
-        grid-column: 10/ 40;
+        grid-column: 10 / 40;
         grid-row: 5 / 21;
-        position: relative;
-        z-index: 1;
-        pointer-events: auto;
-        transform: translateY(30px) rotate(0deg);
-        transition: transform .4s ease-out;
-        background-image: url('https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/Light%20Color%20Paper.jpg?raw=true');
-        background-repeat: no-repeat;
-        background-position: center;
-        display: grid;
-        grid-template-columns: repeat(10, 1fr); /*CSS Grid Generator */
-        grid-template-rows: repeat(15, 1fr);
-        gap: 1px;
     } 
     .stock{
         --stock-rot: 4deg;
@@ -501,20 +523,8 @@ h2{
         background-image: url("https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/shortCounter.png?raw=true");
     }
     .infoCard{
-        grid-column: 12/ 38;
+        grid-column: 12 / 38;
         grid-row: 5 / 23;
-        position: relative;
-        z-index: 1;
-        pointer-events: auto;
-        transform: translateY(30px) rotate(0deg);
-        transition: transform .4s ease-out;
-        background-image: url('https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/Light%20Color%20Paper.jpg?raw=true');
-        background-repeat: no-repeat;
-        background-position: center;
-        display: grid;
-        grid-template-columns: repeat(10, 1fr); /*CSS Grid Generator */
-        grid-template-rows: repeat(15, 1fr);
-        gap: 1px;
     } 
     .stock{
         --stock-rot: 4deg;
