@@ -95,7 +95,10 @@ html,body{
 }
 
 body{
-    background-color: #F8F4EB;
+    background-image: url("https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/background%20Large.png?raw=true");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
     min-height: 100vh;
     position: fixed;
     bottom:0;
@@ -118,9 +121,16 @@ body{
     display: flex;
     align-items: center;
     padding-inline: 1.5rem;
-    background-color: #4b5a3a;      
+    background-color: #202c13;      
     color: #F7E6CA;                   
     z-index: 5;
+    background: none;
+    padding: 0;
+}
+
+.topBar text{
+    font-family: 'Felt-Tip-Woman', bold;
+    font-size: clamp(1rem, 4vw, 1.9rem);
 }
 
 .scene{
