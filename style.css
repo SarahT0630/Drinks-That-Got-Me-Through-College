@@ -313,8 +313,9 @@ body{
     grid-template-rows: repeat(30, 1fr);
     gap: 1px;
     color: rgb(72, 45, 30);
-    box-shadow: 0 6px 16px rgba(72, 45, 30, 0.35);
+    box-shadow: 6px 8px 0 rgba(72, 45, 30, 0.6);
 }
+
 
 .x{
     position: absolute;
