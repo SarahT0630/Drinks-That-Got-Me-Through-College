@@ -121,7 +121,7 @@ body{
     display: flex;
     align-items: center;
     padding-inline: 1.5rem;
-    background-color: #202c13;      
+    background-color: #2f411c;      
     color: #F7E6CA;                   
     z-index: 5;
     background: none;
@@ -144,7 +144,7 @@ body{
     grid-row-gap: 0px;
     width: 100%;
     aspect-ratio: 16 / 6;
-    background-image: url("https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/longCounter.png?raw=true");
+    background-image: url("https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/longBar.png?raw=true");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -576,7 +576,7 @@ h2{
 
     .scene{
         aspect-ratio: 648 / 492;
-        background-image: url("https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/longCounter.png?raw=true");
+        background-image: url("https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/shortBar.png?raw=true");
     }
     .infoCard{
         grid-column: 10 / 40;
@@ -612,7 +612,7 @@ h2{
 
     .scene{
         aspect-ratio: 648 / 492;
-        background-image: url("https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/shortCounter.png?raw=true");
+        background-image: url("https://github.com/SarahT0630/Drinks-That-Got-Me-Through-College/blob/main/images/shortBar.png?raw=true");
     }
     .infoCard{
         grid-column: 12 / 38;
